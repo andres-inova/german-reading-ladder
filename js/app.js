@@ -37,6 +37,17 @@ function isUnlocked(p) {
 const nextPassage = () => passages.find(p => !isPassed(p.id) && isUnlocked(p)) ?? null;
 const dueCards = () => Object.values(S().cards).filter(c => (c.due ?? 0) <= Date.now());
 const lookup = w => formIndex.get(w.toLowerCase());
+const gloss = e => e.gl ?? e.en.split(/[;(]/)[0].trim();
+
+// Words in a passage that are neither known nor in your cards, in order of appearance.
+function newWords(p) {
+  const seen = new Map();
+  for (const t of tokenize(p.text)) {
+    const e = t.word && lookup(t.word);
+    if (e && e.pos !== 'name' && store.wordStatus(e.lemma) === 'new' && !seen.has(e.lemma)) seen.set(e.lemma, { e, word: t.word });
+  }
+  return [...seen.values()];
+}
 
 function knownPercent(p) {
   const words = tokenize(p.text).filter(t => t.word);
@@ -69,6 +80,7 @@ function today() {
   app.innerHTML = `
     <h1>Heute</h1>
     <p class="muted">${streak ? `${streak}-day streak` : 'Start a streak today'}</p>
+    ${Object.keys(S().passages).length ? '' : `<div class="card"><p><b>Willkommen!</b> Each lesson has three parts: a short note, the new words, then a tiny text to read. Tap 🔊 to hear anything, and turn on <i>English</i> or <i>Word by word</i> in the reader whenever you are stuck.</p></div>`}
     <div class="card step">
       <div><span class="num">1</span><b>Review</b></div>
       <p>${due ? `${due} card${due > 1 ? 's' : ''} due` : 'No cards due. Words you save while reading show up here.'}</p>
@@ -124,9 +136,35 @@ function prepare(p) {
       <ul class="examples">${g.examples.map(([de, en]) =>
         `<li><button class="say" data-say="${esc(de)}" aria-label="Play">🔊</button> <span lang="de">${esc(de)}</span><br><span class="muted">${esc(en)}</span></li>`).join('')}</ul>
     </div>
-    <button class="btn" id="go">Read the passage</button>`;
+    <button class="btn" id="go">Next: the new words</button>`;
   bindSay();
-  $('#go').onclick = () => readText(p);
+  $('#go').onclick = () => wordsStep(p);
+}
+
+function wordsStep(p) {
+  const list = newWords(p);
+  if (!list.length) return readText(p);
+  app.innerHTML = `
+    <p class="crumb">Stage ${p.stage.id} · New words</p>
+    <h1>${esc(p.title)}</h1>
+    <p class="muted">${list.length} new word${list.length > 1 ? 's' : ''} in this text. Tap 🔊 to hear each one.</p>
+    <ul class="wordlist preview">${list.map(({ e }) => `
+      <li><button class="say" data-say="${esc(e.lemma.replace(/^der\/die\/das$/, 'der, die, das'))}">🔊</button>
+        <b lang="de" class="g-${e.g ?? ''}">${esc(e.lemma)}</b> <span>${esc(e.en)}</span>
+        ${e.pl ? `<span class="muted small"> · ${esc(e.pl)}</span>` : ''}</li>`).join('')}</ul>
+    <div class="row">
+      <button class="btn" id="add">Add all to my cards and read</button>
+      <button class="btn ghost" id="skip">Just read</button>
+    </div>`;
+  bindSay();
+  const sentenceFor = lemma => sentences(p.text).find(s => tokenize(s).some(t => t.word && lookup(t.word)?.lemma === lemma)) ?? '';
+  $('#add').onclick = () => {
+    const st = S();
+    list.forEach(({ e }) => { st.cards[e.lemma] = { lemma: e.lemma, sentence: sentenceFor(e.lemma), passage: p.id, added: Date.now(), due: Date.now() }; });
+    store.save();
+    readText(p);
+  };
+  $('#skip').onclick = () => readText(p);
 }
 
 function bindSay(root = app) {
@@ -136,14 +174,16 @@ function bindSay(root = app) {
   });
 }
 
-function renderText(text) {
-  return sentences(text).map((sent, si) => `<span class="sent" data-s="${si}">` +
+function renderText(p, opts) {
+  return sentences(p.text).map((sent, si) => `<span class="sent" data-s="${si}">` +
     tokenize(sent).map(t => {
       if (!t.word) return esc(t.text);
       const e = lookup(t.word);
       const status = !e ? 'unknown' : e.pos === 'name' ? 'name' : store.wordStatus(e.lemma);
-      return `<span class="w ${status}" data-w="${esc(t.word)}">${esc(t.word)}</span>`;
-    }).join('') + '</span> ').join('');
+      const g = opts.gloss && e && e.pos !== 'name' ? `<span class="gl">${esc(gloss(e))}</span>` : '';
+      return `<span class="w ${status}${g ? ' has-gl' : ''}" data-w="${esc(t.word)}">${esc(t.word)}${g}</span>`;
+    }).join('') + '</span>' +
+    (opts.english && p.translation?.[si] ? `<span class="tr">${esc(p.translation[si])}</span>` : ' ')).join('');
 }
 
 function readText(p) {
@@ -156,11 +196,20 @@ function readText(p) {
       <button class="btn ghost" id="play">🔊 Play all</button>
       <span class="muted small" id="pct"></span>
     </div>
-    <div class="text" lang="de">${renderText(p.text)}</div>
+    <div class="toggles">
+      <label><input type="checkbox" id="t-gloss"> Word by word</label>
+      ${p.translation ? '<label><input type="checkbox" id="t-en"> English</label>' : ''}
+    </div>
+    <div class="text" lang="de"></div>
     <p class="muted small">Tap any word for its meaning. Dotted words are new, highlighted words are in your cards, plain words are known.</p>
     <button class="btn" id="check">I've read it: check my understanding</button>`;
+  const opts = { gloss: !!p.stage.glossDefault, english: false };
+  $('#t-gloss').checked = opts.gloss;
+  $('#t-gloss').onchange = e => { opts.gloss = e.target.checked; refresh(); };
+  $('#t-en')?.addEventListener('change', e => { opts.english = e.target.checked; refresh(); });
   const refresh = () => {
-    $('.text').innerHTML = renderText(p.text);
+    $('.text').className = `text${opts.english ? ' with-en' : ''}${opts.gloss ? ' with-gl' : ''}`;
+    $('.text').innerHTML = renderText(p, opts);
     $('#pct').textContent = `${knownPercent(p)}% known`;
   };
   refresh();
@@ -286,6 +335,11 @@ function check(p) {
     ...p.cloze.map(q => ({ ...q, kind: 'Fill the gap', prompt: q.s.split('___').map(esc).join('<span class="blank"></span>') })),
     ...p.comprehension.map(q => ({ ...q, kind: 'Understanding', prompt: esc(q.q) })),
   ];
+  for (const q of qs) {
+    const order = q.options.map((_, k) => k).sort(() => Math.random() - 0.5);
+    q.answer = order.indexOf(q.answer);
+    q.options = order.map(k => q.options[k]);
+  }
   let i = 0, right = 0;
   const show = () => {
     if (i >= qs.length) return results(p, right / qs.length);
@@ -294,7 +348,7 @@ function check(p) {
       <p class="crumb">Stage ${p.stage.id} · Check · ${i + 1} of ${qs.length}</p>
       <h1>${esc(p.title)}</h1>
       <div class="card">
-        <p class="muted small">${q.kind}</p>
+        <p class="muted small">${q.kind}${q.kind === 'Fill the gap' ? ' · from the text' : ''}</p>
         <p class="q" lang="de">${q.prompt}</p>
         <div class="options">${q.options.map((o, k) => `<button class="opt" data-k="${k}" lang="de">${esc(o)}</button>`).join('')}</div>
         <div id="fb"></div>

@@ -5,7 +5,7 @@ A personal web app for learning German by reading, from basic texts up to Kafka,
 ## What it does
 
 - **Today:** flashcards due, then the next passage.
-- **Read:** each passage starts with a short grammar note, then the text. Tap any word for its meaning, gender, plural and notes, add it to your cards, or hear it read aloud.
+- **Read:** each passage starts with a short grammar note and its new words, then the text, with optional English and word-by-word glosses. Tap any word for its meaning, gender, plural and notes, add it to your cards, or hear it read aloud.
 - **Check:** fill-the-gap and comprehension questions. 80% unlocks the next passage. All answers are marked automatically.
 - **Review:** flashcards scheduled with FSRS (the algorithm Anki offers), each shown in the sentence you met it in.
 - **Speak:** from any word, practise its sentence: listen, slow playback, a speech check where Safari supports it, or record yourself and compare.

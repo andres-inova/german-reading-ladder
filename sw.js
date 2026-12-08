@@ -1,6 +1,6 @@
 // Offline support: serve from cache, refresh from the network in the background.
 // Bump VERSION when files change so phones pick up the new version.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const FILES = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/text.js', 'js/store.js', 'js/fsrs.js', 'js/speech.js',

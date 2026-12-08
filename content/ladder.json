@@ -2,6 +2,623 @@
   "stages": [
     {
       "id": 0,
+      "title": "First steps",
+      "level": "Absolute beginner",
+      "summary": "Tiny lessons for someone who knows no German. A few new words each, with English and word-by-word help.",
+      "glossDefault": true,
+      "passages": [
+        {
+          "id": "fs1",
+          "title": "Hallo!",
+          "text": "Hallo! Ich bin Lena. Und ich bin Paul. Hallo, Paul!",
+          "translation": [
+            "Hello!",
+            "I am Lena.",
+            "And I am Paul.",
+            "Hello, Paul!"
+          ],
+          "grammar": {
+            "title": "Ich bin = I am",
+            "body": "German sounds mostly as it is written. The ch in ich is a soft hiss, like a whispered h in 'huge'. Tap 🔊 to hear it.\n\nIch bin means I am. Und means and.",
+            "examples": [
+              [
+                "Ich bin Lena.",
+                "I am Lena."
+              ],
+              [
+                "Ich bin Paul.",
+                "I am Paul."
+              ],
+              [
+                "Hallo!",
+                "Hello!"
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "Who is the first speaker?",
+              "options": [
+                "Lena",
+                "Paul",
+                "Anna"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How do you say 'I am' in German?",
+              "options": [
+                "ich bin",
+                "du bist",
+                "er ist"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "Ich ___ Lena.",
+              "options": [
+                "bin",
+                "und",
+                "hallo"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "___ ich bin Paul.",
+              "options": [
+                "Und",
+                "Bin",
+                "Hallo"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs2",
+          "title": "Du bist, er ist",
+          "text": "Ich bin Lena. Du bist Paul. Er ist Max. Sie ist Anna.",
+          "translation": [
+            "I am Lena.",
+            "You are Paul.",
+            "He is Max.",
+            "She is Anna."
+          ],
+          "grammar": {
+            "title": "The verb 'to be' (sein)",
+            "body": "Sein (to be) changes with the person:\nich bin = I am\ndu bist = you are\ner ist = he is\nsie ist = she is\n\nDu is the informal you, for friends and family.",
+            "examples": [
+              [
+                "Du bist Paul.",
+                "You are Paul."
+              ],
+              [
+                "Er ist Max.",
+                "He is Max."
+              ],
+              [
+                "Sie ist Anna.",
+                "She is Anna."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "Who is Max?",
+              "options": [
+                "He",
+                "She",
+                "You"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What does 'du bist' mean?",
+              "options": [
+                "you are",
+                "I am",
+                "she is"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "Du ___ Paul.",
+              "options": [
+                "bist",
+                "bin",
+                "ist"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Er ___ Max.",
+              "options": [
+                "ist",
+                "bist",
+                "bin"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "___ ist Anna.",
+              "options": [
+                "Sie",
+                "Ich",
+                "Du"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs3",
+          "title": "Das ist ein Haus",
+          "text": "Das ist ein Haus. Das Haus ist klein. Das ist eine Katze. Die Katze ist alt.",
+          "translation": [
+            "That is a house.",
+            "The house is small.",
+            "That is a cat.",
+            "The cat is old."
+          ],
+          "grammar": {
+            "title": "Every noun has a gender",
+            "body": "German nouns are masculine, feminine or neuter. You can see it in the word for 'the':\nder (masculine), die (feminine), das (neuter).\n\nThe word for 'a' changes too: ein Haus (neuter), eine Katze (feminine).\n\nNouns always start with a capital letter. Das ist … also means 'That is …'. In this app, der-words are blue, die-words pink and das-words green.",
+            "examples": [
+              [
+                "das Haus — ein Haus",
+                "the house — a house"
+              ],
+              [
+                "die Katze — eine Katze",
+                "the cat — a cat"
+              ],
+              [
+                "Das ist eine Katze.",
+                "That is a cat."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "What is small?",
+              "options": [
+                "The house",
+                "The cat",
+                "Lena"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is old?",
+              "options": [
+                "The cat",
+                "The house",
+                "Paul"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "Das ist ___ Haus.",
+              "options": [
+                "ein",
+                "eine",
+                "die"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "___ Katze ist alt.",
+              "options": [
+                "Die",
+                "Das",
+                "Ein"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Das Haus ist ___.",
+              "options": [
+                "klein",
+                "eine",
+                "das"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs4",
+          "title": "Ich habe ein Buch",
+          "text": "Ich habe ein Buch. Das Buch ist gut. Paul hat einen Hund. Der Hund ist nicht klein.",
+          "translation": [
+            "I have a book.",
+            "The book is good.",
+            "Paul has a dog.",
+            "The dog is not small."
+          ],
+          "grammar": {
+            "title": "haben = to have; nicht = not",
+            "body": "ich habe = I have, du hast = you have, er/sie hat = he/she has.\n\nNicht means not. It usually comes after the verb: Der Hund ist nicht klein.\n\nDer Hund is masculine. After haben, ein becomes einen for masculine nouns: Paul hat einen Hund. You will learn why later; for now just notice it.",
+            "examples": [
+              [
+                "Ich habe ein Buch.",
+                "I have a book."
+              ],
+              [
+                "Paul hat einen Hund.",
+                "Paul has a dog."
+              ],
+              [
+                "Das ist nicht gut.",
+                "That is not good."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "What does Paul have?",
+              "options": [
+                "A dog",
+                "A cat",
+                "A house"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Is the dog small?",
+              "options": [
+                "No",
+                "Yes",
+                "We don't know"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "Ich ___ ein Buch.",
+              "options": [
+                "habe",
+                "hat",
+                "bin"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Paul ___ einen Hund.",
+              "options": [
+                "hat",
+                "habe",
+                "ist"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Der Hund ist ___ klein.",
+              "options": [
+                "nicht",
+                "ein",
+                "und"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs5",
+          "title": "Kaffee oder Tee?",
+          "text": "Ich lese ein Buch. Paul trinkt Kaffee. Anna trinkt Tee. Und ich? Ich trinke Wasser.",
+          "translation": [
+            "I am reading a book.",
+            "Paul drinks coffee.",
+            "Anna drinks tea.",
+            "And me?",
+            "I drink water."
+          ],
+          "grammar": {
+            "title": "Verb endings: ich -e, er/sie -t",
+            "body": "Most verbs follow one pattern. Take trinken (to drink):\nich trinke = I drink\ndu trinkst = you drink\ner/sie trinkt = he/she drinks\n\nGerman has one present tense: Ich lese means both 'I read' and 'I am reading'.",
+            "examples": [
+              [
+                "Ich trinke Tee.",
+                "I drink tea."
+              ],
+              [
+                "Paul trinkt Kaffee.",
+                "Paul drinks coffee."
+              ],
+              [
+                "Ich lese.",
+                "I am reading."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "What does Anna drink?",
+              "options": [
+                "Tea",
+                "Coffee",
+                "Water"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What does the narrator drink?",
+              "options": [
+                "Water",
+                "Tea",
+                "Coffee"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "Paul ___ Kaffee.",
+              "options": [
+                "trinkt",
+                "trinke",
+                "lese"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Ich ___ Wasser.",
+              "options": [
+                "trinke",
+                "trinkt",
+                "hat"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs6",
+          "title": "Wo wohnst du?",
+          "text": "Wo ist Paul? Paul ist in Berlin. Ich wohne in Hamburg. Und du? Wo wohnst du?",
+          "translation": [
+            "Where is Paul?",
+            "Paul is in Berlin.",
+            "I live in Hamburg.",
+            "And you?",
+            "Where do you live?"
+          ],
+          "grammar": {
+            "title": "Questions: the verb comes early",
+            "body": "With a question word, the verb comes right after it: Wo ist Paul? Wo wohnst du?\n\nwo = where. wohnen = to live (in a place): ich wohne, du wohnst, er wohnt.\n\nThe w in German sounds like an English v: Wo sounds like 'voh'.",
+            "examples": [
+              [
+                "Wo ist Paul?",
+                "Where is Paul?"
+              ],
+              [
+                "Ich wohne in Hamburg.",
+                "I live in Hamburg."
+              ],
+              [
+                "Wo wohnst du?",
+                "Where do you live?"
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "Where is Paul?",
+              "options": [
+                "In Berlin",
+                "In Hamburg",
+                "At home"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Where does the narrator live?",
+              "options": [
+                "In Hamburg",
+                "In Berlin",
+                "We don't know"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "___ ist Paul?",
+              "options": [
+                "Wo",
+                "Was",
+                "Und"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Ich ___ in Hamburg.",
+              "options": [
+                "wohne",
+                "wohnst",
+                "wohnt"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Wo wohnst ___?",
+              "options": [
+                "du",
+                "ich",
+                "er"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs7",
+          "title": "Ja oder nein?",
+          "text": "Ist das ein Hund? Nein, das ist eine Katze. Ist Kafka gut? Ja, Kafka ist sehr gut.",
+          "translation": [
+            "Is that a dog?",
+            "No, that is a cat.",
+            "Is Kafka good?",
+            "Yes, Kafka is very good."
+          ],
+          "grammar": {
+            "title": "Yes/no questions: the verb comes first",
+            "body": "To ask a yes/no question, put the verb first: Das ist ein Hund (statement) → Ist das ein Hund? (question).\n\nja = yes, nein = no, sehr = very.",
+            "examples": [
+              [
+                "Ist das ein Buch?",
+                "Is that a book?"
+              ],
+              [
+                "Ja, das ist ein Buch.",
+                "Yes, that is a book."
+              ],
+              [
+                "Nein, das ist ein Haus.",
+                "No, that is a house."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "Is it a dog?",
+              "options": [
+                "No, it's a cat",
+                "Yes",
+                "No, it's a house"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What do they say about Kafka?",
+              "options": [
+                "He is very good",
+                "He is old",
+                "He is small"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "___ das ein Hund?",
+              "options": [
+                "Ist",
+                "Bin",
+                "Hat"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Nein, das ist ___ Katze.",
+              "options": [
+                "eine",
+                "ein",
+                "einen"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Kafka ist ___ gut.",
+              "options": [
+                "sehr",
+                "nicht",
+                "und"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "fs8",
+          "title": "Ich lerne Deutsch",
+          "text": "Was ist das? Das ist ein Buch von Kant. Kant ist sehr schwer. Aber ich lerne Deutsch!",
+          "translation": [
+            "What is that?",
+            "That is a book by Kant.",
+            "Kant is very difficult.",
+            "But I am learning German!"
+          ],
+          "grammar": {
+            "title": "Putting it together",
+            "body": "You can now read short sentences with ich, du, er, sie, sein, haben, and simple verbs.\n\nwas = what. von = by, from. schwer = difficult, heavy. aber = but. lernen = to learn.\n\nNext comes stage 1: longer passages about Lena's life. Use 'English' and 'Word by word' in the reader whenever you get stuck.",
+            "examples": [
+              [
+                "Was ist das?",
+                "What is that?"
+              ],
+              [
+                "Ein Buch von Kant.",
+                "A book by Kant."
+              ],
+              [
+                "Ich lerne Deutsch.",
+                "I am learning German."
+              ]
+            ]
+          },
+          "comprehension": [
+            {
+              "q": "Whose book is it?",
+              "options": [
+                "Kant's",
+                "Kafka's",
+                "Paul's"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Is Kant easy?",
+              "options": [
+                "No, very difficult",
+                "Yes, very easy",
+                "We don't know"
+              ],
+              "answer": 0
+            }
+          ],
+          "cloze": [
+            {
+              "s": "___ ist das?",
+              "options": [
+                "Was",
+                "Wo",
+                "Ja"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Das ist ein Buch ___ Kant.",
+              "options": [
+                "von",
+                "und",
+                "aber"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Aber ich ___ Deutsch!",
+              "options": [
+                "lerne",
+                "lernt",
+                "bin"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
       "title": "Foundations",
       "level": "A1–A2",
       "summary": "Everyday German: who you are, family, daily routine, ordering, the past, and a first thought about Kant.",
@@ -14,20 +631,91 @@
             "title": "Present tense and the verb sein",
             "body": "Regular verbs take endings on the stem: ich wohne, du wohnst, er/sie wohnt, wir wohnen, ihr wohnt, sie/Sie wohnen.\n\nSein (to be) is irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.\n\nGern after a verb means you like doing it: Ich lese gern = I like reading. Nicht gern = don't like.",
             "examples": [
-              ["Ich wohne in Berlin.", "I live in Berlin."],
-              ["Er ist Koch.", "He is a cook."],
-              ["Ich trinke gern Kaffee.", "I like drinking coffee."]
+              [
+                "Ich wohne in Berlin.",
+                "I live in Berlin."
+              ],
+              [
+                "Er ist Koch.",
+                "He is a cook."
+              ],
+              [
+                "Ich trinke gern Kaffee.",
+                "I like drinking coffee."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Woher kommt Lena?", "options": ["Aus Berlin", "Aus Hamburg", "Aus München"], "answer": 1 },
-            { "q": "Was ist Paul von Beruf?", "options": ["Lehrer", "Koch", "Arzt"], "answer": 1 },
-            { "q": "Wie heißt die Katze?", "options": ["Kant", "Hegel", "Paul"], "answer": 0 }
+            {
+              "q": "Woher kommt Lena?",
+              "options": [
+                "Aus Berlin",
+                "Aus Hamburg",
+                "Aus München"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Was ist Paul von Beruf?",
+              "options": [
+                "Lehrer",
+                "Koch",
+                "Arzt"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Wie heißt die Katze?",
+              "options": [
+                "Kant",
+                "Hegel",
+                "Paul"
+              ],
+              "answer": 0
+            }
           ],
           "cloze": [
-            { "s": "Ich ___ dreißig Jahre alt.", "options": ["bin", "ist", "bist"], "answer": 0 },
-            { "s": "Er ___ sehr gut.", "options": ["koche", "kocht", "kochen"], "answer": 1 },
-            { "s": "Wir ___ eine kleine Wohnung.", "options": ["hat", "habe", "haben"], "answer": 2 }
+            {
+              "s": "Ich ___ dreißig Jahre alt.",
+              "options": [
+                "bin",
+                "ist",
+                "bist"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Er ___ sehr gut.",
+              "options": [
+                "koche",
+                "kocht",
+                "kochen"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Wir ___ eine kleine Wohnung.",
+              "options": [
+                "hat",
+                "habe",
+                "haben"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "Hello!",
+            "My name is Lena.",
+            "I am thirty years old and come from Hamburg.",
+            "Now I live in Berlin.",
+            "I am a teacher.",
+            "I like reading books, and I like drinking coffee.",
+            "My boyfriend is called Paul.",
+            "He is a cook.",
+            "He cooks very well, but he doesn't like reading.",
+            "We have a small apartment and a cat.",
+            "The cat is called Kant.",
+            "She sleeps all day."
           ]
         },
         {
@@ -38,20 +726,90 @@
             "title": "Gender: der, die, das",
             "body": "Every German noun has a gender. Learn each noun with its article.\n\nMasculine: der Vater, ein Vater, mein Vater.\nFeminine: die Mutter, eine Mutter, meine Mutter.\nNeuter: das Kind, ein Kind, mein Kind.\nPlural (all genders): die Kinder, meine Kinder.\n\nAfter haben, a masculine ein becomes einen: Ich habe einen Bruder. This is the accusative case, covered properly in passage 4.",
             "examples": [
-              ["Der Hund ist alt.", "The dog is old."],
-              ["Meine Schwester ist acht.", "My sister is eight."],
-              ["Ich habe einen Bruder.", "I have a brother."]
+              [
+                "Der Hund ist alt.",
+                "The dog is old."
+              ],
+              [
+                "Meine Schwester ist acht.",
+                "My sister is eight."
+              ],
+              [
+                "Ich habe einen Bruder.",
+                "I have a brother."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Was studiert der Bruder?", "options": ["Musik", "Medizin", "Philosophie"], "answer": 2 },
-            { "q": "Wie alt ist die Schwester?", "options": ["Acht", "Zehn", "Zwanzig"], "answer": 0 },
-            { "q": "Wann essen alle zusammen?", "options": ["Am Montag", "Am Sonntag", "Jeden Abend"], "answer": 1 }
+            {
+              "q": "Was studiert der Bruder?",
+              "options": [
+                "Musik",
+                "Medizin",
+                "Philosophie"
+              ],
+              "answer": 2
+            },
+            {
+              "q": "Wie alt ist die Schwester?",
+              "options": [
+                "Acht",
+                "Zehn",
+                "Zwanzig"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Wann essen alle zusammen?",
+              "options": [
+                "Am Montag",
+                "Am Sonntag",
+                "Jeden Abend"
+              ],
+              "answer": 1
+            }
           ],
           "cloze": [
-            { "s": "___ Vater heißt Thomas.", "options": ["Mein", "Meine", "Meinen"], "answer": 0 },
-            { "s": "Ich habe ___ Bruder.", "options": ["ein", "eine", "einen"], "answer": 2 },
-            { "s": "___ Hund ist alt und sehr müde.", "options": ["Der", "Die", "Das"], "answer": 0 }
+            {
+              "s": "___ Vater heißt Thomas.",
+              "options": [
+                "Mein",
+                "Meine",
+                "Meinen"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Ich habe ___ Bruder.",
+              "options": [
+                "ein",
+                "eine",
+                "einen"
+              ],
+              "answer": 2
+            },
+            {
+              "s": "___ Hund ist alt und sehr müde.",
+              "options": [
+                "Der",
+                "Die",
+                "Das"
+              ],
+              "answer": 0
+            }
+          ],
+          "translation": [
+            "This is my family.",
+            "My father is called Thomas, and my mother is called Anna.",
+            "I have a brother and a sister.",
+            "My brother is twenty.",
+            "He studies philosophy in Heidelberg.",
+            "My sister is still a child.",
+            "She is eight and goes to school.",
+            "We also have a dog.",
+            "The dog is old and very tired.",
+            "The children like playing with the dog.",
+            "On Sunday we all eat together."
           ]
         },
         {
@@ -62,20 +820,89 @@
             "title": "The verb comes second; separable verbs",
             "body": "In a German main clause the conjugated verb is always the second element. If a sentence starts with a time phrase, the subject moves after the verb: Am Morgen stehe ich auf (not: Am Morgen ich stehe).\n\nSome verbs have a prefix that splits off and goes to the end: aufstehen → Ich stehe um sieben Uhr auf. fernsehen → Ich sehe fern.",
             "examples": [
-              ["Heute lese ich Kafka.", "Today I am reading Kafka."],
-              ["Ich stehe um sieben Uhr auf.", "I get up at seven."],
-              ["Am Abend sehe ich fern.", "In the evening I watch TV."]
+              [
+                "Heute lese ich Kafka.",
+                "Today I am reading Kafka."
+              ],
+              [
+                "Ich stehe um sieben Uhr auf.",
+                "I get up at seven."
+              ],
+              [
+                "Am Abend sehe ich fern.",
+                "In the evening I watch TV."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Wann steht Lena auf?", "options": ["Um fünf Uhr", "Um sieben Uhr", "Um acht Uhr"], "answer": 1 },
-            { "q": "Wie fährt sie zur Arbeit?", "options": ["Mit dem Auto", "Mit dem Fahrrad", "Mit der U-Bahn"], "answer": 2 },
-            { "q": "Was liest sie heute?", "options": ["Kafka", "Kant", "Eine Zeitung"], "answer": 0 }
+            {
+              "q": "Wann steht Lena auf?",
+              "options": [
+                "Um fünf Uhr",
+                "Um sieben Uhr",
+                "Um acht Uhr"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Wie fährt sie zur Arbeit?",
+              "options": [
+                "Mit dem Auto",
+                "Mit dem Fahrrad",
+                "Mit der U-Bahn"
+              ],
+              "answer": 2
+            },
+            {
+              "q": "Was liest sie heute?",
+              "options": [
+                "Kafka",
+                "Kant",
+                "Eine Zeitung"
+              ],
+              "answer": 0
+            }
           ],
           "cloze": [
-            { "s": "Am Morgen ___ ich um sieben Uhr auf.", "options": ["stehe", "steht", "stehen"], "answer": 0 },
-            { "s": "Dann ___ ich mit der U-Bahn zur Arbeit.", "options": ["fährt", "fahre", "fahren"], "answer": 1 },
-            { "s": "Am Abend sehe ich ___.", "options": ["auf", "an", "fern"], "answer": 2 }
+            {
+              "s": "Am Morgen ___ ich um sieben Uhr auf.",
+              "options": [
+                "stehe",
+                "steht",
+                "stehen"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Dann ___ ich mit der U-Bahn zur Arbeit.",
+              "options": [
+                "fährt",
+                "fahre",
+                "fahren"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Am Abend sehe ich ___.",
+              "options": [
+                "auf",
+                "an",
+                "fern"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "In the morning I get up at seven o'clock.",
+            "First I drink a coffee.",
+            "Then I take the subway to work.",
+            "Work starts at eight o'clock.",
+            "At noon I eat with colleagues.",
+            "In the afternoon I have a lot to do.",
+            "At five o'clock I go home.",
+            "In the evening I read a book or watch TV.",
+            "Today I'm reading Kafka.",
+            "The book is short, but not easy."
           ]
         },
         {
@@ -86,20 +913,92 @@
             "title": "The accusative case",
             "body": "The direct object of a verb is in the accusative. Only masculine articles change: der → den, ein → einen. Feminine, neuter and plural stay the same.\n\nDer Kuchen ist gut (subject). Der Kellner bringt den Kuchen (object).\n\nMöchten (would like) is polite and very common: ich möchte, du möchtest, er/sie möchte, wir/Sie möchten.",
             "examples": [
-              ["Ich möchte einen Tee.", "I would like a tea."],
-              ["Der Kellner bringt den Kaffee.", "The waiter brings the coffee."],
-              ["Ich nehme ein Stück Kuchen.", "I'll have a piece of cake."]
+              [
+                "Ich möchte einen Tee.",
+                "I would like a tea."
+              ],
+              [
+                "Der Kellner bringt den Kaffee.",
+                "The waiter brings the coffee."
+              ],
+              [
+                "Ich nehme ein Stück Kuchen.",
+                "I'll have a piece of cake."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Was trinkt Lena?", "options": ["Kaffee", "Tee", "Wasser"], "answer": 1 },
-            { "q": "Wer bezahlt?", "options": ["Lena", "Der Kellner", "Paul"], "answer": 2 },
-            { "q": "Wie viel kostet das?", "options": ["Elf Euro", "Zehn Euro", "Zwölf Euro"], "answer": 0 }
+            {
+              "q": "Was trinkt Lena?",
+              "options": [
+                "Kaffee",
+                "Tee",
+                "Wasser"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Wer bezahlt?",
+              "options": [
+                "Lena",
+                "Der Kellner",
+                "Paul"
+              ],
+              "answer": 2
+            },
+            {
+              "q": "Wie viel kostet das?",
+              "options": [
+                "Elf Euro",
+                "Zehn Euro",
+                "Zwölf Euro"
+              ],
+              "answer": 0
+            }
           ],
           "cloze": [
-            { "s": "Ich möchte ___ Tee, bitte.", "options": ["ein", "einen", "eine"], "answer": 1 },
-            { "s": "Der Kellner bringt ___ Kuchen.", "options": ["den", "der", "dem"], "answer": 0 },
-            { "s": "Was ___ Sie?", "options": ["möchte", "möchtest", "möchten"], "answer": 2 }
+            {
+              "s": "Ich möchte ___ Tee, bitte.",
+              "options": [
+                "ein",
+                "einen",
+                "eine"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Der Kellner bringt ___ Kuchen.",
+              "options": [
+                "den",
+                "der",
+                "dem"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Was ___ Sie?",
+              "options": [
+                "möchte",
+                "möchtest",
+                "möchten"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "Paul and Lena are sitting in a café.",
+            "The waiter comes.",
+            "\"Good afternoon!",
+            "What would you like?\"",
+            "\"I'd like a tea, please,\" says Lena.",
+            "\"And I'll have a coffee and a piece of cake,\" says Paul.",
+            "\"Of course.",
+            "Would you also like water?\"",
+            "\"No, thank you.\"",
+            "The waiter brings the tea, the coffee and the cake.",
+            "The cake is very good.",
+            "At the end Paul pays.",
+            "That costs eleven euros."
           ]
         },
         {
@@ -110,20 +1009,87 @@
             "title": "Talking about the past: the Perfekt",
             "body": "Spoken German talks about the past with haben or sein plus a past participle at the end of the clause: Ich habe ein Buch gelesen.\n\nMost verbs use haben. Verbs of movement or change of state use sein: Ich bin gefahren. Paul ist geblieben.\n\nRegular participles: ge- + stem + -t (machen → gemacht). Irregular ones end in -en and often change the vowel (sehen → gesehen, treffen → getroffen). Verbs with be- have no ge- (besuchen → besucht).",
             "examples": [
-              ["Ich habe lange geschlafen.", "I slept for a long time."],
-              ["Wir sind in die Stadt gefahren.", "We went into town."],
-              ["Wir haben ein Museum besucht.", "We visited a museum."]
+              [
+                "Ich habe lange geschlafen.",
+                "I slept for a long time."
+              ],
+              [
+                "Wir sind in die Stadt gefahren.",
+                "We went into town."
+              ],
+              [
+                "Wir haben ein Museum besucht.",
+                "We visited a museum."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Was haben sie im Museum gesehen?", "options": ["Filme", "Alte Bilder", "Tiere"], "answer": 1 },
-            { "q": "Was hat Paul am Sonntag gemacht?", "options": ["Er ist zu Hause geblieben.", "Er hat gearbeitet.", "Er ist nach Hamburg gefahren."], "answer": 0 },
-            { "q": "Wo hat Lena das Buch gelesen?", "options": ["Im Café", "Im Bett", "Im Park"], "answer": 2 }
+            {
+              "q": "Was haben sie im Museum gesehen?",
+              "options": [
+                "Filme",
+                "Alte Bilder",
+                "Tiere"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Was hat Paul am Sonntag gemacht?",
+              "options": [
+                "Er ist zu Hause geblieben.",
+                "Er hat gearbeitet.",
+                "Er ist nach Hamburg gefahren."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Wo hat Lena das Buch gelesen?",
+              "options": [
+                "Im Café",
+                "Im Bett",
+                "Im Park"
+              ],
+              "answer": 2
+            }
           ],
           "cloze": [
-            { "s": "Dann ___ ich in die Stadt gefahren.", "options": ["habe", "bin", "ist"], "answer": 1 },
-            { "s": "Wir haben ein Museum ___.", "options": ["besucht", "besuchen", "gebesucht"], "answer": 0 },
-            { "s": "Am Sonntag ist Paul zu Hause ___.", "options": ["bleiben", "bleibt", "geblieben"], "answer": 2 }
+            {
+              "s": "Dann ___ ich in die Stadt gefahren.",
+              "options": [
+                "habe",
+                "bin",
+                "ist"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Wir haben ein Museum ___.",
+              "options": [
+                "besucht",
+                "besuchen",
+                "gebesucht"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Am Sonntag ist Paul zu Hause ___.",
+              "options": [
+                "bleiben",
+                "bleibt",
+                "geblieben"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "On Saturday I slept late.",
+            "Then I went into town with Paul.",
+            "We went for a walk and visited a museum.",
+            "In the museum we saw old paintings.",
+            "In the evening we met friends and ate together.",
+            "On Sunday Paul stayed at home.",
+            "I sat in the park and read a book.",
+            "It was a lovely weekend."
           ]
         },
         {
@@ -134,26 +1100,95 @@
             "title": "Modal verbs and more separable verbs",
             "body": "Modal verbs (können, müssen, wollen, möchten…) push the main verb to the end of the clause in its infinitive form: Ich kann ihn nicht verstehen.\n\nkönnen: ich kann, du kannst, er/sie kann, wir können, ihr könnt, sie können.\n\nMore separable verbs: anschauen (Er schaut die Bäume an), nachdenken über (Ich denke über die Zeit nach). Nachdenken über = to think about, reflect on. A useful verb for philosophy.",
             "examples": [
-              ["Ich kann Kant noch nicht verstehen.", "I can't understand Kant yet."],
-              ["Er schaut die Bäume an.", "He looks at the trees."],
-              ["Ich denke über die Zeit nach.", "I am thinking about time."]
+              [
+                "Ich kann Kant noch nicht verstehen.",
+                "I can't understand Kant yet."
+              ],
+              [
+                "Er schaut die Bäume an.",
+                "He looks at the trees."
+              ],
+              [
+                "Ich denke über die Zeit nach.",
+                "I am thinking about time."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Was macht der Mann mit dem Buch?", "options": ["Er liest viel.", "Er liest nicht.", "Er verkauft es."], "answer": 1 },
-            { "q": "Worüber denkt er nach?", "options": ["Über die Zeit", "Über das Wetter", "Über den Park"], "answer": 0 },
-            { "q": "Von wem ist das Buch?", "options": ["Kafka", "Hegel", "Kant"], "answer": 2 }
+            {
+              "q": "Was macht der Mann mit dem Buch?",
+              "options": [
+                "Er liest viel.",
+                "Er liest nicht.",
+                "Er verkauft es."
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Worüber denkt er nach?",
+              "options": [
+                "Über die Zeit",
+                "Über das Wetter",
+                "Über den Park"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Von wem ist das Buch?",
+              "options": [
+                "Kafka",
+                "Hegel",
+                "Kant"
+              ],
+              "answer": 2
+            }
           ],
           "cloze": [
-            { "s": "Er schaut die Bäume ___.", "options": ["nach", "an", "auf"], "answer": 1 },
-            { "s": "Ich kann ihn noch nicht ___.", "options": ["verstehen", "versteht", "verstehe"], "answer": 0 },
-            { "s": "Ich denke über die Zeit ___.", "options": ["an", "auf", "nach"], "answer": 2 }
+            {
+              "s": "Er schaut die Bäume ___.",
+              "options": [
+                "nach",
+                "an",
+                "auf"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Ich kann ihn noch nicht ___.",
+              "options": [
+                "verstehen",
+                "versteht",
+                "verstehe"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Ich denke über die Zeit ___.",
+              "options": [
+                "an",
+                "auf",
+                "nach"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "In the park an old man sits on a bench every day.",
+            "He always has a book with him, but he doesn't read.",
+            "He looks at the trees and thinks.",
+            "One day I ask him: \"What are you thinking?\"",
+            "He smiles and says: \"I'm thinking about time.",
+            "What is time?",
+            "I don't know.\"",
+            "Then he shows me the book.",
+            "It is by Kant.",
+            "\"Kant knows, perhaps,\" he says, \"but I can't understand him yet.\""
           ]
         }
       ]
     },
     {
-      "id": 1,
+      "id": 2,
       "title": "First real texts",
       "level": "A2–B1",
       "summary": "Short original texts by real authors, starting with a Kafka parable. More passages are coming.",
@@ -167,20 +1202,84 @@
             "title": "The simple past and verb-final clauses",
             "body": "Written stories use the Präteritum (simple past): war, ging, sah, lief, sagte. Regular verbs add -te: sagen → sagte, fragen → fragte. Irregular verbs change the vowel: gehen → ging, sehen → sah, laufen → lief.\n\nSubordinate clauses send the conjugated verb to the end: als ich eine Turmuhr mit meiner Uhr verglich; daß es schon viel später war; da ich ihn selbst nicht finden kann.\n\nKafka's sentence runs on with commas. Read it clause by clause.",
             "examples": [
-              ["Ich ging zum Bahnhof.", "I went to the station."],
-              ["…, daß es schon viel später war.", "…that it was already much later."],
-              ["…, da ich ihn selbst nicht finden kann.", "…since I can't find it myself."]
+              [
+                "Ich ging zum Bahnhof.",
+                "I went to the station."
+              ],
+              [
+                "…, daß es schon viel später war.",
+                "…that it was already much later."
+              ],
+              [
+                "…, da ich ihn selbst nicht finden kann.",
+                "…since I can't find it myself."
+              ]
             ]
           },
           "comprehension": [
-            { "q": "Wohin geht der Erzähler?", "options": ["Zum Bahnhof", "Nach Hause", "Zur Arbeit"], "answer": 0 },
-            { "q": "Wen fragt er nach dem Weg?", "options": ["Einen Freund", "Einen Schutzmann", "Eine Frau"], "answer": 1 },
-            { "q": "Was antwortet der Schutzmann?", "options": ["Er zeigt ihm den Weg.", "Er sagt nichts.", "„Gibs auf.“"], "answer": 2 }
+            {
+              "q": "Wohin geht der Erzähler?",
+              "options": [
+                "Zum Bahnhof",
+                "Nach Hause",
+                "Zur Arbeit"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Wen fragt er nach dem Weg?",
+              "options": [
+                "Einen Freund",
+                "Einen Schutzmann",
+                "Eine Frau"
+              ],
+              "answer": 1
+            },
+            {
+              "q": "Was antwortet der Schutzmann?",
+              "options": [
+                "Er zeigt ihm den Weg.",
+                "Er sagt nichts.",
+                "„Gibs auf.“"
+              ],
+              "answer": 2
+            }
           ],
           "cloze": [
-            { "s": "Ich mußte mich sehr ___.", "options": ["beeilen", "beeile", "beeilt"], "answer": 0 },
-            { "s": "Er ___ und sagte: »Von mir willst du den Weg erfahren?«", "options": ["lächelt", "lächelte", "gelächelt"], "answer": 1 },
-            { "s": "Es war sehr früh am Morgen, die Straßen rein und ___.", "options": ["voll", "laut", "leer"], "answer": 2 }
+            {
+              "s": "Ich mußte mich sehr ___.",
+              "options": [
+                "beeilen",
+                "beeile",
+                "beeilt"
+              ],
+              "answer": 0
+            },
+            {
+              "s": "Er ___ und sagte: »Von mir willst du den Weg erfahren?«",
+              "options": [
+                "lächelt",
+                "lächelte",
+                "gelächelt"
+              ],
+              "answer": 1
+            },
+            {
+              "s": "Es war sehr früh am Morgen, die Straßen rein und ___.",
+              "options": [
+                "voll",
+                "laut",
+                "leer"
+              ],
+              "answer": 2
+            }
+          ],
+          "translation": [
+            "It was very early in the morning, the streets clean and empty, I was going to the station.",
+            "When I compared a tower clock with my watch, I saw that it was already much later than I had thought, I had to hurry a lot, the shock of this discovery made me unsure of the way, I didn't know my way around this town very well yet, fortunately there was a policeman nearby, I ran to him and breathlessly asked him the way.",
+            "He smiled and said: \"You want to learn the way from me?\"",
+            "\"Yes,\" I said, \"since I can't find it myself.\"",
+            "\"Give it up, give it up,\" he said, and turned away with a great sweep, like people who want to be alone with their laughter."
           ]
         }
       ]

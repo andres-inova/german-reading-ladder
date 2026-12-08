@@ -121,3 +121,12 @@ nav a.active { color: var(--ink); font-weight: 600; }
 .sheet-head { display: flex; align-items: center; gap: 6px; }
 .sheet-head h2 { font-family: var(--serif); font-size: 26px; margin: 0; }
 .close { position: absolute; right: 12px; top: 10px; border: 0; background: none; font-size: 20px; color: var(--muted); cursor: pointer; }
+
+.toggles { display: flex; gap: 18px; margin: 4px 0; font-size: 15px; }
+.toggles label { display: flex; align-items: center; gap: 6px; margin: 0; }
+.text.with-en .sent { display: block; margin-top: 12px; }
+.tr { display: block; font-family: var(--sans); font-size: 15px; color: var(--muted); line-height: 1.4; }
+.w.has-gl { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.25; vertical-align: top; margin-bottom: 6px; }
+.gl { font-family: var(--sans); font-size: 11px; color: var(--muted); max-width: 9em; text-align: center; white-space: normal; text-decoration: none; }
+.text.with-gl { line-height: 1.4; }
+.preview li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }

@@ -2,7 +2,7 @@
 // that no surface form maps to two entries, and that answers are valid.
 // Run: node scripts/check-content.mjs
 import { readFileSync } from 'node:fs';
-import { tokenize, buildFormIndex } from '../js/text.js';
+import { tokenize, sentences, buildFormIndex } from '../js/text.js';
 
 const ladder = JSON.parse(readFileSync(new URL('../content/ladder.json', import.meta.url)));
 const lexicon = JSON.parse(readFileSync(new URL('../content/lexicon.json', import.meta.url)));
@@ -23,6 +23,9 @@ for (const stage of ladder.stages) {
     if (missing.size) { console.log(`${p.id} missing: ${[...missing].join(', ')}`); problems += missing.size; }
     for (const q of [...p.comprehension, ...p.cloze]) {
       if (!(q.answer >= 0 && q.answer < q.options.length)) { console.log(`${p.id} bad answer index`); problems++; }
+    }
+    if (p.translation && p.translation.length !== sentences(p.text).length) {
+      console.log(`${p.id} has ${p.translation.length} translations for ${sentences(p.text).length} sentences`); problems++;
     }
     for (const q of p.cloze) {
       if (!q.s.includes('___')) { console.log(`${p.id} cloze without blank: ${q.s}`); problems++; }
